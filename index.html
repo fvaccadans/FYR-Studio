@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Agencia FYR — Diseño Web</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="site-header" id="top">
+  <div class="container header-inner">
+    <h1 class="brand">FYR Studio</h1>
+
+    <nav class="nav">
+      <a href="#inicio" class="nav-link">Inicio</a>
+      <a href="#servicios" class="nav-link">Servicios</a>
+      <a href="#portfolio" class="nav-link">Portafolio</a>
+      <a href="#contacto" class="nav-link">Contacto</a>
+    </nav>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+  </div>
+</header>
+
+
+  <main>
+    <!-- INICIO -->
+    <section class="hero" id="inicio">
+
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h2>Diseño web que comunica.<span class="accent"> Diseño con propósito.</span></h2>
+          <p class="lead">
+            Somos <strong>FYR Studio</strong>, una agencia enfocada en crear experiencias digitales claras y memorables.
+            Diseñamos y desarrollamos sitios web, infografías interactivas y productos digitales pensados para usuario.
+          </p>
+         
+          <div class="cta-row">
+            <a href="#servicios" class="btn">Ver servicios</a>
+            <a href="#contacto" class="btn ghost">Contactanos</a>
+          </div>
+        </div>
+
+        <img src="fluyendo.jpg" alt="Ajedrez" style="width:80%">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios" class="section">
+      <div class="container">
+        <h2 class="section-title">Servicios</h2>
+        <p class="section-sub">Cómo trabajamos — proceso de diseño y desarrollo web.</p>
+
+        <div class="process-grid">
+          <div class="process-item">
+            <h3>1. Investigación</h3>
+            <p>Brief, análisis de público, benchmarking y definición de objetivos.</p>
+          </div>
+          <div class="process-item">
+            <h3>2. Diseño</h3>
+            <p>Wireframes, prototipado y diseño visual móvil-first con foco en usabilidad.</p>
+          </div>
+          <div class="process-item">
+            <h3>3. Desarrollo</h3>
+            <p>HTML5, CSS moderno, JS para interactividad y entrega con documentación y optimización.</p>
+          </div>
+          <div class="process-item">
+            <h3>4. Entrega & Soporte</h3>
+            <p>Pruebas, versionado, despliegue, capacitación y mantenimiento básico.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio" class="section alt">
+      <div class="container">
+        <h2 class="section-title">Portafolio — Trabajos del curso</h2>
+        
+
+        <div class="cards-grid">
+          <!-- 1) Infografías interactivas -->
+          <article class="card">
+            <div class="card-media" aria-hidden="true">
+              <img src="sanaa.png" alt="Ajedrez" style="width:100%">
+            </div>
+            <div class="card-body">
+              
+              <h3>Nagare</h3>
+              <p>Construcción de un espacio basado en SANAA.</p>
+
+            </div>
+          </article>
+
+          <!-- 2) Portafolio Web -->
+          <article class="card">
+            <div class="card-media">
+              <img src="mariscal.jpg" alt="Ajedrez" style="width:100%">
+            </div>
+            <div class="card-body">
+                          <h3>Muestra Javier Mariscal</h3>
+              <p>Creación de cartelería para muestra basada en Javier Mariscal.</p>
+              </div>
+          </article>
+
+          <!-- 3) Infografía Ajedrez (PENDIENTE para Entrega 1) -->
+          <article class="card pending">
+            <div class="card">
+  <div class="card-media">
+    <img src="logo.jpg" alt="Ajedrez" style="width:100%">
+    <a href="Kaossa.html" style="text-decoration: none; color: inherit;">
+  </div>
+  <div class="card-body">
+    
+      <h3>KAOSSA</h3>
+      <p>Ajedrez inspirado en el cubismo.</p>
+      
+    
+  </div>
+</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="section contact-section">
+      <div class="container contact-grid">
+        <div class="contact-card">
+          <h2>Contacto</h2>
+          <p>Completa el formulario o envíanos un correo directamente.</p>
+          <form id="contactForm" novalidate>
+            <label>
+              Nombre
+              <input type="text" name="name" id="name" required minlength="2" />
+            </label>
+            <label>
+              Correo
+              <input type="email" name="email" id="email" required />
+            </label>
+            <label>
+              Mensaje
+              <textarea name="message" id="message" rows="5" required minlength="10"></textarea>
+            </label>
+            <div class="form-actions">
+              <button type="submit" class="btn">Enviar</button>
+              <button type="reset" class="btn ghost">Limpiar</button>
+            </div>
+            <p id="formFeedback" class="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <div class="map-wrap">
+          <h3>Ubicación (Montevideo)</h3>
+          <iframe
+            title="Mapa Montevideo"
+            src="https://www.google.com/maps?q=-34.9011,-56.1645&z=13&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <p class="small">Montevideo, Uruguay.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+               <div class="social">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Behance">Beh</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+<script>
+  document.querySelector('.brand').addEventListener('click', () => {
+    location.href = "#inicio";
+  });
+</script>
+
+
+</body>
+</html>

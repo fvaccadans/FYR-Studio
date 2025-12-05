@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>KAOSSA</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="site-header" id="top">
+
+    <div class="container header-inner">
+      <h1 class="brand">FYR Studio</h1>
+      <nav class="nav">
+        <a href="#inicio" class="nav-link">Inicio</a>
+        <a href="#servicios" class="nav-link">Proceso</a>
+        <a href="#portfolio" class="nav-link">Contenido</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- INICIO -->
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h2><span class="accent"> KAOSSA</span></h2>
+          <p class="lead">
+            <strong>Kaossa</strong> no es solo un objeto lúdico: es un gesto artístico que interroga la relación entre orden y desorden, entre estrategia y violencia, entre juego y guerra. Al integrar los principios del cubismo y la fuerza expresiva del Guernica, este ajedrez invita al espectador-jugador a experimentar la belleza inquietante del caos controlado y a reflexionar sobre cómo, incluso en las reglas más estrictas, persiste la posibilidad de la ruptura.
+          </p>
+         
+          <div class="cta-row">
+            <a href="#portfolio" class="btn">Ver contenido</a>
+           
+          </div>
+        </div>
+
+        <img src="logo.jpg" alt="Ajedrez" style="width:100%">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios" class="section">
+      <div class="container">
+        <h2 class="section-title">Proceso</h2>
+       
+        <div class="process-grid">
+          <div class="process-item">
+            <img src="proceso (3).jpg" style="width:100%">
+            <p>Prototipo de piezas hechas en cartón gris.</p>
+          </div>
+          <div class="process-item">
+           <img src="proceso (1).jpg" style="width:100%">
+           <p>Fabricación del tablero con tablas de MDF pintadas a mano.</p>
+          </div>
+          <div class="process-item">
+            <img src="proceso (2).jpg" style="width:100%">
+            <p>Piezas finales en MDF antes de pintar.</p>
+          </div>
+          <div class="process-item">
+            <img src="afiche.jpg" style="width:100%">
+            <p>Afiche cultural para exposición en museo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio" class="section alt">
+      <div class="container">
+        <h2 class="section-title">Contenido</h2>
+        
+
+        <div class="cards-grid">
+          <!-- 1) Infografías interactivas -->
+          <article class="card">
+            <div class="card-media" aria-hidden="true">
+              <img src="guernica.jpg" alt="Ajedrez" style="width:100%">
+            </div>
+            <div class="card-body">
+              <h3>Inspiración</h3>
+              <p>El Guernica, pintado por Pablo Picasso representa el caos y el dolor de la guerra civil española, especialmente el bombardeo a Guernica, ciudad del País Vasco.</p>
+              
+            </div>
+          </article>
+
+          <!-- 2) Portafolio Web -->
+          <article class="card">
+            <div class="card-media">
+              <img src="tablero.png" alt="Ajedrez" style="width:100%">
+            </div>
+            <div class="card-body">
+              <h3>Tablero</h3>
+             <p>Formas geométricas irregulares, que se apilan y forman una “torre” en donde cada nivel contiene figuras de la obra, para darle la sensación de superposición, desorden y caos.</p>
+             
+            </div>
+          </article>
+
+          <!-- 3) Infografía Ajedrez (PENDIENTE para Entrega 1) -->
+          <article class="card pending">
+            <div class="card">
+  <div class="card-media">
+    <img src="fichas.png" alt="Ajedrez" style="width:100%">
+  </div>
+  <div class="card-body">
+          <h3>Piezas</h3>
+      
+      
+      <button class="btn secondary" data-modal="modal-infografias">Información</button>
+  </div>
+</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="section contact-section">
+      <div class="container contact-grid">
+        <div class="contact-card">
+          <h2>Contacto</h2>
+          <p>Completa el formulario o envíanos un correo directamente.</p>
+          <form id="contactForm" novalidate>
+            <label>
+              Nombre
+              <input type="text" name="name" id="name" required minlength="2" />
+            </label>
+            <label>
+              Correo
+              <input type="email" name="email" id="email" required />
+            </label>
+            <label>
+              Mensaje
+              <textarea name="message" id="message" rows="5" required minlength="10"></textarea>
+            </label>
+            <div class="form-actions">
+              <button type="submit" class="btn">Enviar</button>
+              <button type="reset" class="btn ghost">Limpiar</button>
+            </div>
+            <p id="formFeedback" class="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <div class="map-wrap">
+          <h3>Ubicación (Montevideo)</h3>
+          <iframe
+            title="Mapa Montevideo"
+            src="https://www.google.com/maps?q=-34.9011,-56.1645&z=13&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <p class="small">Montevideo, Uruguay.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+               <div class="social">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Behance">Beh</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+<!-- MODAL: Demo interactiva (chart simple) --> 
+<div class="modal" id="modal-infografias" aria-hidden="true"> <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle"> 
+  <button class="modal-close" data-close>×</button>
+   <h3 id="modalTitle">Piezas</h3> 
+
+   <p>Cada pieza es una reinterpretación de algunos elementos tomados del cuadro</p>
+    
+   <div class="interactive-demo">
+  <h3 style="margin-top:0;">Infografía Interactiva</h3>
+
+  <p>Hacé clic en cada pieza para ver su movimiento.</p>
+
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px;">
+    
+    <div onclick="showInfo('peon')" style="background:var(--glass);border:1px solid rgba(255,255,255,0.05);padding:12px;border-radius:10px;cursor:pointer;text-align:center">
+      <strong>Peón</strong>
+    </div>
+
+    <div onclick="showInfo('torre')" style="background:var(--glass);border:1px solid rgba(255,255,255,0.05);padding:12px;border-radius:10px;cursor:pointer;text-align:center">
+      <strong>Torre</strong>
+    </div>
+
+    <div onclick="showInfo('caballo')" style="background:var(--glass);border:1px solid rgba(255,255,255,0.05);padding:12px;border-radius:10px;cursor:pointer;text-align:center">
+      <strong>Caballo</strong>
+    </div>
+
+    <div onclick="showInfo('reina')" style="background:var(--glass);border:1px solid rgba(255,255,255,0.05);padding:12px;border-radius:10px;cursor:pointer;text-align:center">
+      <strong>Reina</strong>
+    </div>
+
+    <div onclick="showInfo('rey')" style="background:var(--glass);border:1px solid rgba(255,255,255,0.05);padding:12px;border-radius:10px;cursor:pointer;text-align:center">
+      <strong>Rey</strong>
+    </div>
+
+  </div>
+
+  <div id="piece-info" style="margin-top:16px;padding:12px;background:rgba(255,255,255,0.03);border-radius:8px;display:none"></div>
+</div>
+
+   </div> 
+ </div> 
+ <script src="script.js"></script>
+ <script>
+function showInfo(piece){
+  const box = document.getElementById("piece-info");
+  let text="";
+
+  if(piece === "peon") text = "El peón avanza una casilla, captura en diagonal y puede hacer primer movimiento doble.";
+  if(piece === "torre") text = "La torre se mueve en líneas rectas: horizontal y vertical.";
+  if(piece === "caballo") text = "El caballo se mueve en L y puede saltar sobre otras piezas.";
+  if(piece === "reina") text = "La reina se mueve en cualquier dirección.";
+  if(piece === "rey") text = "El rey se mueve una casilla en cualquier dirección.";
+
+  box.innerText = text;
+  box.style.display = "block";
+}
+</script>
+
+<script>
+  document.querySelector('.brand').addEventListener('click', () => {
+    location.href = "index.html";
+  });
+</script>
+
+  </body>
+</html>
